@@ -1,5 +1,5 @@
 # MC-MED v13 - 02c: karar zamaniyla ayni dakikada girilen istemler (o == T)
-# Ana kodlamada (02_events.py, build) t < T kosulu nedeniyle bu istemler Cox modellerine hic girmez.
+# Ana kodlamada (02_events.py, build) t < T kosulu nedeniyle sonuc zamani istemden once olmayan bu istemler Cox modellerine girmez; negatif sureli olanlar sonuc anindan itibaren istenmis-sonuclanmis sayilir.
 # Burada tersi sinanir: istem karardan 0,5 saniye once girilmis ve karar aninda bekliyor sayilir -> cp_otie_pend.csv
 import os, polars as pl
 C=os.environ['CACHE'].rstrip('/')+'/'; D=1/120; MODS=['lab','xr','us','ct','mri']; tat=pl.col('r')-pl.col('o'); eq=pl.col('o')==pl.col('T')
