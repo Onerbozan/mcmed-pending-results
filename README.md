@@ -22,6 +22,9 @@ Run everything from the repository root.
 6. `Rscript code/05_pool.R`: Rubin pooling, linearity tests, period interaction, event counts by state
 7. `Rscript code/06_ph.R 0` (repeat for 0 to 4): Schoenfeld tests
 8. `python code/07_figures.py`: Figure 2
+9. `python code/02c_order_ties.py`: alternative coding of orders entered in the same minute as the decision
+10. `NC=2 Rscript code/08_mi_sensitivity.R`, then `Rscript code/08b_mi_pool.R`: period, interaction and sensitivity models in all 10 imputed datasets, pooled with Rubin's rules. The manuscript reports these instead of the single-imputation estimates from step 4.
+11. `Rscript code/09_fitter_validation.R`: comparison of `cox_fast` with `survival::coxph` in the five primary models
 
 ## Software
 
